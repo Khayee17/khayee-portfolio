@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kha Yee | UI/UX Designer & Frontend Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <h1 class="logo">Kha Yee</h1>
+        <nav>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-inner">
+            <!-- Left: Text -->
+            <div class="hero-text">
+                <div class="shape1"></div>
+                <div class="shape2"></div>
+                <div class="shape3"></div>
+
+                <!-- UI icons row -->
+                <div class="ui-icons">
+                    <img src="icons/layout.svg" alt="Layout" />
+                    <img src="icons/code.svg" alt="Code" />
+                    <img src="icons/figma.svg" alt="Figma" />
+                </div>
+            
+                <h1>Hello, I'm <span class="highlight">Kha Yee</span></h1>
+                <h2>UI/UX Designer & Frontend Developer</h2>
+            
+                <p>
+                As a recent graduate in Software Engineering, I am passionate about building <span>meaningful interfaces</span> and <span>intuitive experiences</span>. I am eager to grow in UI/UX and frontend development, merging creativity with technology to bring ideas to life.
+                </p>
+            
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="files/Khayee_CV.pdf" class="btn secondary" target="_blank">View CV</a>
+                </div>
+            </div>
+        
+            <!-- Right: Illustration -->
+            <div class="hero-illustration">
+                <img src="images/illustration-Khayee.png" alt="Illustration of Kha Yee" />
+            </div>
+        </div>
+    </section>
+  
+    
+    <!-- About + Skills Section -->
+    <section id="about-skills" class="about-skills-section section">
+        <div class="about-photo">
+            <img src="images/illustration-Khayee2.png" alt="Kha Yee Photo" />
+        </div>
+        <div class="about-skills-content">
+            <section class="about-content" id="about" >
+    <h2 class="section-title">About Me</h2>
+    <p class="section-desc">
+      I’m a Software Engineering graduate who loves combining creativity with
+                    technology to create meaningful user experiences. <br/> With a foundation in UI/UX design
+      and front-end development, I focus on turning ideas into visually appealing and
+      functional interfaces.
+    </p>
+  </section>
+
+            <section class="skills-content" id="skills" >
+                <h2 class="section-title">Technical Skills</h2>
+                <ul class="skills-list">
+                    <li><strong>Frontend Development / UIUX:</strong> HTML, CSS, JavaScript, React.js, Bootstrap, Figma, Canva</li>
+                    <li><strong>Backend Development:</strong> Node.js, Java, PHP, Laravel</li>
+                    <li><strong>Database Management:</strong> MySQL (phpMyAdmin), MongoDB</li>
+                    <li><strong>Tools & Version Control:</strong> Visual Studio Code, Git, GitHub, Bitbucket</li>
+                </ul>
+            </section>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+        <div class="projects-flip-grid">
+            <!-- Projects 1 -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-img">
+                            <img src="images/project1-logo.png" alt="Food Ordering System Logo" />
+                        </div>
+                        <div class="flip-badges">
+                            <span class="proj-tag">Laravel</span>
+                            <span class="proj-tag">PHP</span>
+                            <span class="proj-tag">MySQL</span>
+                            <span class="proj-tag">JavaScript</span>
+                            <span class="proj-tag">Bootstrap</span>
+                            <span class="proj-tag">TwilioAPI</span>
+                        </div>
+                        <div class="flip-title">Advanced Pre-order & Food Ordering System</div>
+                        <div class="flip-desc">
+                            A Laravel based restaurant system enabling meal pre-orders and virtual queuing with real time updates and WhatsApp notifications to minimize customer waiting.
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="flip-back-btns">
+                            <a href="https://github.com/Khayee17/Food-Ordering-System.git" class="flip-btn flip-btn-github" title="GitHub" target="_blank"> 
+                            <svg width="23" height="23" fill="none" viewBox="0 0 24 24"><path fill="#0ea5e9" d="M12 .5C5.5.5.5 5.7.5 12.3c0 5.1 3.3 9.4 8 11 .6.1.8-.2.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.8.1-.9.1-.9 1 .1 1.5 1 1.5 1 .9 1.7 2.5 1.2 3.1.9.1-.7.3-1.2.6-1.5-2.6-.3-5.2-1.3-5.2-5.5 0-1.2.4-2.1 1-2.8-.1-.3-.5-1.5.1-3.1 0 0 .8-.3 2.7 1.1.8-.2 1.7-.4 2.6-.4s1.8.1 2.6.4c1.9-1.5 2.7-1.1 2.7-1.1.6 1.6.2 2.8.1 3.1.6.7 1 1.6 1 2.8 0 4.2-2.6 5.2-5.2 5.5.4.4.6.9.6 1.7v2.5c0 .5.2.8.8.6 4.7-1.6 8-5.9 8-11C23.5 5.7 18.5.5 12 .5Z"/></svg>
+                            </a>
+                            <a href="https://drive.google.com/file/d/10vQLDQDg0jVRlKRcfv5pAO09Qi0Kl6z4/view?usp=drive_link" class="flip-btn flip-btn-demo" title="Demo" target="_blank">
+                            <svg height="23" width="23" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#bae6fd"/><polygon points="10,8 16,12 10,16" fill="#0ea5e9"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Projects 2 -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-img demo-img-1"></div>
+                        <div class="flip-badges">
+                            <span class="proj-tag">Laravel</span>
+                            <span class="proj-tag">PHP</span>
+                            <span class="proj-tag">MySQL</span>
+                            <span class="proj-tag">JavaScript</span>
+                            <span class="proj-tag">Vue</span>
+                            <span class="proj-tag">CSS</span>
+                        </div>
+                        <div class="flip-title">Employee Training Record Management System</div>
+                        <div class="flip-desc">
+                            A web application for managing and tracking employee training activities, including scheduling, assignment, and PDF report generation.
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="flip-back-btns">
+                            <a href="https://github.com/Khayee17/TrainingRecord.git" class="flip-btn flip-btn-github" title="GitHub" target="_blank"> 
+                            <svg width="23" height="23" fill="none" viewBox="0 0 24 24"><path fill="#0ea5e9" d="M12 .5C5.5.5.5 5.7.5 12.3c0 5.1 3.3 9.4 8 11 .6.1.8-.2.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.8.1-.9.1-.9 1 .1 1.5 1 1.5 1 .9 1.7 2.5 1.2 3.1.9.1-.7.3-1.2.6-1.5-2.6-.3-5.2-1.3-5.2-5.5 0-1.2.4-2.1 1-2.8-.1-.3-.5-1.5.1-3.1 0 0 .8-.3 2.7 1.1.8-.2 1.7-.4 2.6-.4s1.8.1 2.6.4c1.9-1.5 2.7-1.1 2.7-1.1.6 1.6.2 2.8.1 3.1.6.7 1 1.6 1 2.8 0 4.2-2.6 5.2-5.2 5.5.4.4.6.9.6 1.7v2.5c0 .5.2.8.8.6 4.7-1.6 8-5.9 8-11C23.5 5.7 18.5.5 12 .5Z"/></svg>
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=ZpPsN_U5iEM" class="flip-btn flip-btn-demo" title="Demo" target="_blank">
+                            <svg height="23" width="23" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#bae6fd"/><polygon points="10,8 16,12 10,16" fill="#0ea5e9"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Projects 3 -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-img">
+                            <img src="images/project3-logo.png" alt="Productivity Tool Calendar System Logo" />
+                        </div>
+                        <div class="flip-badges">
+                            <span class="proj-tag">Laravel</span>
+                            <span class="proj-tag">PHP</span>
+                            <span class="proj-tag">MySQL</span>
+                            <span class="proj-tag">JavaScript</span>
+                            <span class="proj-tag">CSS</span>
+                        </div>
+                        <div class="flip-title">Productivity Tool Calendar System</div>
+                        <div class="flip-desc">
+                            A personal productivity web application that helps users organize their daily lives through a calendar, goal tracking, task prioritization, and financial management tools.
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="flip-back-btns">
+                            <a href="https://github.com/Khayee17/Productivity-Tool-Calendar-System-PLANNET.git" class="flip-btn flip-btn-github" title="GitHub" target="_blank"> 
+                            <svg width="23" height="23" fill="none" viewBox="0 0 24 24"><path fill="#0ea5e9" d="M12 .5C5.5.5.5 5.7.5 12.3c0 5.1 3.3 9.4 8 11 .6.1.8-.2.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.8.1-.9.1-.9 1 .1 1.5 1 1.5 1 .9 1.7 2.5 1.2 3.1.9.1-.7.3-1.2.6-1.5-2.6-.3-5.2-1.3-5.2-5.5 0-1.2.4-2.1 1-2.8-.1-.3-.5-1.5.1-3.1 0 0 .8-.3 2.7 1.1.8-.2 1.7-.4 2.6-.4s1.8.1 2.6.4c1.9-1.5 2.7-1.1 2.7-1.1.6 1.6.2 2.8.1 3.1.6.7 1 1.6 1 2.8 0 4.2-2.6 5.2-5.2 5.5.4.4.6.9.6 1.7v2.5c0 .5.2.8.8.6 4.7-1.6 8-5.9 8-11C23.5 5.7 18.5.5 12 .5Z"/></svg>
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=fWt5QLRLaKE" class="flip-btn flip-btn-demo" title="Demo" target="_blank">
+                            <svg height="23" width="23" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#bae6fd"/><polygon points="10,8 16,12 10,16" fill="#0ea5e9"/></svg>
+                            </a>
+                        </div>
+      </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+<section id="experience" class="section light experience">
+    <h2 class="section-title">Experience</h2>
+
+  <div class="timeline-vertical">
+    <!-- ER Group Technology - Left Side -->
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="experience-header">
+          <div class="experience-info">
+            <span class="timeframe">June 2025 – August 2025</span>
+            <h3>Frontend Developer Intern</h3>
+            <div class="company-info">
+              <span class="company-name">ER Group Technology Sdn Bhd</span>
+              <div class="company-logo">
+                <img src="images/er-group-logo.png" alt="ER Group Technology Logo" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="achievements">
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M9 12l2 2 4-4" stroke="#0ea5e9" stroke-width="2"/>
+                <path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9 9 4.03 9 9z" stroke="#0ea5e9" stroke-width="2"/>
+              </svg>
+            </div>
+            <p>Assisted in developing and testing the company's POS system (JavaScript, React, Ant Design, CSS).</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke="#0ea5e9" stroke-width="2"/>
+                <line x1="9" y1="9" x2="15" y2="9" stroke="#0ea5e9" stroke-width="2"/>
+                <line x1="9" y1="15" x2="15" y2="15" stroke="#0ea5e9" stroke-width="2"/>
+              </svg>
+            </div>
+            <p>Designed and built the Admin Ordering module from scratch using Figma, improving POS usability.</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#0ea5e9" stroke-width="2"/>
+                <path d="M13 8H7" stroke="#0ea5e9" stroke-width="2"/>
+                <path d="M17 12H7" stroke="#0ea5e9" stroke-width="2"/>
+              </svg>
+            </div>
+            <p>Supported marketing efforts by creating web content and Facebook visuals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Newpages Network - Right Side -->
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="experience-header">
+          <div class="experience-info">
+            <span class="timeframe">February 2023 – May 2023</span>
+            <h3>Web Designer Intern</h3>
+            <div class="company-info">
+              <span class="company-name">Newpages Network Sdn Bhd</span>
+              <div class="company-logo">
+                <img src="images/newpages-logo.png" alt="Newpages Network Logo" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="achievements">
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="#0ea5e9" stroke-width="2"/>
+                <polyline points="3.27,6.96 12,12.01 20.73,6.96" stroke="#0ea5e9" stroke-width="2"/>
+                <line x1="12" y1="22.08" x2="12" y2="12" stroke="#0ea5e9" stroke-width="2"/>
+              </svg>
+            </div>
+            <p>Managed and uploaded client product information via CMS, ensuring accuracy and consistency.</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke="#0ea5e9" stroke-width="2"/>
+                <line x1="9" y1="9" x2="15" y2="9" stroke="#0ea5e9" stroke-width="2"/>
+                <line x1="9" y1="15" x2="15" y2="15" stroke="#0ea5e9" stroke-width="2"/>
+              </svg>
+            </div>
+            <p>Developed homepage and about pages using predefined layouts and brand guidelines.</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#0ea5e9" stroke-width="2"/>
+              </svg>
+            </div>
+            <p>Gained practical experience in web content management and UI layout arrangement.</p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  
+  
+  
+  
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-container">
+            <div class="contact-content">
+                <h2 class="section-title">Let's Work Together</h2>
+                
+                <div class="contact-description">
+                    <p>I'm passionate about creating exceptional digital experiences and solving complex problems through innovative design and development. <br/> Let's discuss how we can work together to build something amazing.</p>
+                </div>
+                <div class="contact-cta">
+                    <p class="cta-text">Ready to start our journey together?</p>
+                    <div class="contact-links">
+                        <a href="mailto:khayee117@gmail.com" class="contact-btn primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                                <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            Send Email
+                        </a>
+                        <a href="https://www.linkedin.com/in/khayee17" target="_blank" class="contact-btn secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2"/>
+                                <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            Connect on LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-visual">
+                <div class="contact-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Back to top button -->
+  <a href="#home" class="back-to-top">↑</a>
+
+  <footer>
+    <p>© 2025 Kha Yee. Keep designing, keep growing.</p>
+  </footer>
+
+  <script>
+    // Scroll reveal animation
+    const sections = document.querySelectorAll('.section');
+    const reveal = () => {
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) sec.classList.add('visible');
+      });
+    };
+    window.addEventListener('scroll', reveal);
+    reveal();
+  
+    // Back-to-top visibility
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        document.body.classList.add('scrolled');
+      } else {
+        document.body.classList.remove('scrolled');
+      }
+    });
+  </script>
+  
+</body>
+</html>
