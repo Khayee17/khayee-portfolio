@@ -43,14 +43,38 @@ body {
 }
 
 .nav-links a {
+    position: relative;
     text-decoration: none;
     color: #334155;
     font-weight: 500;
     transition: color 0.3s;
 }
 
-.nav-links a:hover {
+/* 下划线条 */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: #0ea5e9;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+/* hover 时显示 */
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* 当前 section 的 active 状态 */
+.nav-links a.active {
     color: #0ea5e9;
+}
+
+.nav-links a.active::after {
+    width: 100%;
 }
 
 /* Hero Section — Pastel Wave Style */
@@ -153,48 +177,48 @@ body {
 .hero-text .shape1,
 .hero-text .shape2,
 .hero-text .shape3 {
-  content: "";
-  display: block;
-  opacity: 0.6;
+    content: "";
+    display: block;
+    opacity: 0.6;
 }
 
 /* shape1 — 小矩形条 */
 .hero-text .shape1 {
-  top: -10px;
-  right: -130px;
-  width: 80px;
-  height: 12px;
-  background: rgba(14, 165, 233, 0.15);
-  border-radius: 6px;
-  animation: floatSlow 8s ease-in-out infinite alternate;
+    top: -10px;
+    right: -130px;
+    width: 80px;
+    height: 12px;
+    background: rgba(14, 165, 233, 0.15);
+    border-radius: 6px;
+    animation: floatSlow 8s ease-in-out infinite alternate;
 }
 
 /* shape2 — 半透明圆 */
 .hero-text .shape2 {
-  bottom: -100px;
-  left: 400px;
-  width: 100px;
-  height: 100px;
-  background: rgba(14, 165, 233, 0.08);
-  border-radius: 50%;
-  animation: floatSlow 10s ease-in-out infinite alternate-reverse;
+    bottom: -100px;
+    left: 400px;
+    width: 100px;
+    height: 100px;
+    background: rgba(14, 165, 233, 0.08);
+    border-radius: 50%;
+    animation: floatSlow 10s ease-in-out infinite alternate-reverse;
 }
 
 /* shape3 — UI小方框 */
 .hero-text .shape3 {
-  bottom: -10%;
-  right: -450px;
-  width: 70px;
-  height: 70px;
-  border: 1.8px solid rgba(14, 165, 233, 0.2);
-  border-radius: 10px;
-  transform: rotate(120deg);
-  animation: floatSlow 3s ease-in-out infinite alternate;
+    bottom: -10%;
+    right: -450px;
+    width: 70px;
+    height: 70px;
+    border: 1.8px solid rgba(14, 165, 233, 0.2);
+    border-radius: 10px;
+    transform: rotate(120deg);
+    animation: floatSlow 3s ease-in-out infinite alternate;
 }
 
 @keyframes floatSlow {
-  from { transform: translateY(0) rotate(0deg); }
-  to { transform: translateY(-10px) rotate(25deg); }
+    from { transform: translateY(0) rotate(0deg); }
+    to { transform: translateY(-10px) rotate(25deg); }
 }
 
 /* top left UI icons row */
@@ -390,82 +414,82 @@ body {
   
 /* Projects 统一风格美化 */
 .projects-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 2.1rem 2.4rem;
-  margin-top: 2.7rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2.1rem 2.4rem;
+    margin-top: 2.7rem;
 }
 
 .project-card {
-  background: linear-gradient(120deg, #f8fafc 68%, #e0f2fe 100%);
-  border-radius: 21px;
-  box-shadow: 0 6px 32px 0 rgba(14,165,233,0.09);
-  padding: 2.1rem 1.55rem 1.5rem 1.65rem;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  transition: box-shadow .26s, transform .25s;
-  overflow: hidden;
-  border: 1.5px solid #e0f2fe;
+    background: linear-gradient(120deg, #f8fafc 68%, #e0f2fe 100%);
+    border-radius: 21px;
+    box-shadow: 0 6px 32px 0 rgba(14,165,233,0.09);
+    padding: 2.1rem 1.55rem 1.5rem 1.65rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: box-shadow .26s, transform .25s;
+    overflow: hidden;
+    border: 1.5px solid #e0f2fe;
 }
 .project-card:hover {
-  box-shadow: 0 16px 48px 0 rgba(14,165,233,0.13);
-  transform: translateY(-6px) scale(1.027);
+    box-shadow: 0 16px 48px 0 rgba(14,165,233,0.13);
+    transform: translateY(-6px) scale(1.027);
 }
 .project-title {
-  font-size: 1.22rem;
-  font-weight: 700;
-  margin-bottom: 0.38rem;
-  color: #0ea5e9;
-  background: linear-gradient(90deg,#0ea5e9,#60a5fa 82%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  letter-spacing: 0.01em;
-  line-height: 1.14;
+    font-size: 1.22rem;
+    font-weight: 700;
+    margin-bottom: 0.38rem;
+    color: #0ea5e9;
+    background: linear-gradient(90deg,#0ea5e9,#60a5fa 82%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0.01em;
+    line-height: 1.14;
 }
 .project-meta {
-  font-size: 0.98rem;
-  color: #0284c7;
-  opacity: 0.9;
-  margin-bottom: 0.48rem;
-  font-weight: 580;
-  letter-spacing: 0.04em;
+    font-size: 0.98rem;
+    color: #0284c7;
+    opacity: 0.9;
+    margin-bottom: 0.48rem;
+    font-weight: 580;
+    letter-spacing: 0.04em;
 }
 .project-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.7rem;
-  margin-bottom: 0.56rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.7rem;
+    margin-bottom: 0.56rem;
 }
 .proj-tag {
-  background: #fff;
-  padding: 0.39rem 1.12rem 0.39rem 1.12rem;
-  border-radius: 11px;
-  color: #0ea5e9;
-  font-size: 0.98rem;
-  font-weight: 520;
-  border: 1.2px solid #e0f2fe;
-  transition: background 0.16s, color 0.15s, border-color 0.15s;
-  white-space: nowrap;
+    background: #fff;
+    padding: 0.39rem 1.12rem 0.39rem 1.12rem;
+    border-radius: 11px;
+    color: #0ea5e9;
+    font-size: 0.98rem;
+    font-weight: 520;
+    border: 1.2px solid #e0f2fe;
+    transition: background 0.16s, color 0.15s, border-color 0.15s;
+    white-space: nowrap;
 }
 .proj-tag:hover {
-  background: #e0f2fe;
-  color: #0284c7;
-  border-color: #bae6fd;
+    background: #e0f2fe;
+    color: #0284c7;
+    border-color: #bae6fd;
 }
 .project-desc {
-  margin-top: 0.18rem;
-  padding-left: 1.05em;
+    margin-top: 0.18rem;
+    padding-left: 1.05em;
 }
 .project-desc li {
-  color: #334155;
-  font-size: 1.01rem;
-  margin-bottom: 0.35rem;
-  line-height: 1.67;
-  font-weight: 470;
-  letter-spacing: 0.01em;
+    color: #334155;
+    font-size: 1.01rem;
+    margin-bottom: 0.35rem;
+    line-height: 1.67;
+    font-weight: 470;
+    letter-spacing: 0.01em;
 }
 @media (max-width: 1110px) {
   .projects-grid {
@@ -499,10 +523,10 @@ body {
     justify-content: space-between;
     align-items: flex-start;
     flex-wrap: wrap;
-  }
+}
   
   /* 中间线 */
-  .timeline-horizontal::before {
+.timeline-horizontal::before {
     content: "";
     position: absolute;
     top: 50%;
@@ -513,25 +537,25 @@ body {
     opacity: 0.4;
     border-radius: 2px;
     transform: translateY(-50%);
-  }
-  
-  /* 每个节点 */
-  .timeline-item {
+}
+
+/* 每个节点 */
+.timeline-item {
     position: relative;
     width: 45%;
     margin-bottom: 3rem;
-  }
-  
-  .timeline-item.left {
+}
+
+.timeline-item.left {
     text-align: right;
-  }
-  
-  .timeline-item.right {
+}
+
+.timeline-item.right {
     text-align: left;
-  }
-  
-  /* 节点圆点 */
-  .timeline-dot {
+}
+
+/* 节点圆点 */
+.timeline-dot {
     position: absolute;
     top: 50%;
     width: 18px;
@@ -541,92 +565,92 @@ body {
     box-shadow: 0 0 0 5px rgba(14, 165, 233, 0.1);
     transform: translateY(-50%);
     transition: transform 0.3s ease;
-  }
-  
-  .timeline-item.left .timeline-dot {
+}
+
+.timeline-item.left .timeline-dot {
     right: -9px;
-  }
-  
-  .timeline-item.right .timeline-dot {
+}
+
+.timeline-item.right .timeline-dot {
     left: -9px;
-  }
-  
-  .timeline-item:hover .timeline-dot {
+}
+
+.timeline-item:hover .timeline-dot {
     transform: translateY(-50%) scale(1.2);
-  }
-  
-  /* 内容卡片 */
-  .timeline-content {
+}
+
+/* 内容卡片 */
+.timeline-content {
     background: #f8fafc;
     padding: 1.5rem 1.8rem;
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(14, 165, 233, 0.06);
     display: inline-block;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-  
-  .timeline-item:hover .timeline-content {
+}
+
+.timeline-item:hover .timeline-content {
     transform: translateY(-4px);
     box-shadow: 0 8px 16px rgba(14, 165, 233, 0.1);
-  }
-  
-  .timeline-content h3 {
+}
+
+.timeline-content h3 {
     color: #0ea5e9;
     margin-bottom: 0.3rem;
     font-size: 1.2rem;
     font-weight: 600;
-  }
-  
-  .timeline-content .role {
+}
+
+.timeline-content .role {
     display: block;
     color: #475569;
     font-size: 0.95rem;
     margin-bottom: 0.8rem;
-  }
-  
-  .timeline-content ul {
+}
+
+.timeline-content ul {
     margin-left: 1.2rem;
     padding: 0;
     list-style-type: disc;
-  }
-  
-  .timeline-content ul li {
+}
+
+.timeline-content ul li {
     color: #334155;
     font-size: 0.95rem;
     line-height: 1.6;
     margin-bottom: 0.4rem;
     transition: color 0.3s;
-  }
-  
-  .timeline-content ul li:hover {
+}
+
+.timeline-content ul li:hover {
     color: #0ea5e9;
-  }
-  
-  /* 响应式 */
-  @media (max-width: 900px) {
+}
+
+/* 响应式 */
+@media (max-width: 900px) {
     .timeline-horizontal {
-      flex-direction: column;
+    flex-direction: column;
     }
-  
+
     .timeline-horizontal::before {
-      left: 30px;
-      width: 2px;
-      height: 100%;
-      top: 0;
-      transform: none;
+    left: 30px;
+    width: 2px;
+    height: 100%;
+    top: 0;
+    transform: none;
     }
-  
+
     .timeline-item {
-      width: 100%;
-      text-align: left !important;
-      padding-left: 3rem;
+    width: 100%;
+    text-align: left !important;
+    padding-left: 3rem;
     }
-  
+
     .timeline-item.left .timeline-dot,
     .timeline-item.right .timeline-dot {
-      left: 20px;
+    left: 20px;
     }
-  }
+}
   
   
   
@@ -945,6 +969,26 @@ body {
     padding: 0 2rem;
   }
   
+  /* 滚动动画 */
+  .timeline-item {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+  }
+  
+  .timeline-item.animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .timeline-item.animate:nth-child(1) {
+    transition-delay: 0.2s;
+  }
+  
+  .timeline-item.animate:nth-child(2) {
+    transition-delay: 0.4s;
+  }
+  
   /* 垂直时间线 */
   .timeline-vertical::before {
     content: "";
@@ -956,13 +1000,6 @@ body {
     background: linear-gradient(180deg, #0ea5e9 0%, #93c5fd 100%);
     border-radius: 2px;
     transform: translateX(-50%);
-  }
-  
-  /* 时间线项目 */
-  .timeline-item {
-    position: relative;
-    margin-bottom: 3rem;
-    width: 45%;
   }
   
   /* 左右布局 */
